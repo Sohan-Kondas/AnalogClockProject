@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customizable Analog Clock Applet</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+            flex-direction: column;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .applet-container {
+            border: 2px solid #ccc;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #fff;
+            padding: 10px; 
+        }
+        applet {
+            display: block; 
+            border-radius: 8px; 
+        }
+        p {
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: #666;
+            text-align: center;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Customizable Analog Clock</h1>
+    <div class="applet-container">
+        <!--
+            The <applet> tag is used to embed Java Applets.
+            - code: Specifies the fully qualified name of the Applet class.
+                    (e.g., com.example.clock.AnalogClockApplet)
+            - archive: (Optional) Specifies a JAR file containing the Applet classes.
+                       If not used, the browser will look for .class files in the codebase.
+            - width, height: Dimensions of the Applet display area.
+            - codebase: (Optional) Base URL of the Applet. Defaults to the current document's URL.
+        -->
+        <applet code="com.example.clock.AnalogClockApplet"
+                archive="AnalogClockApplet.jar" width="600"
+                height="500">
+            Your browser does not support Java Applets.
+            Please ensure Java is installed and enabled, or try a different browser/environment.
+        </applet>
+    </div>
+    <p>
+        **Note:** Modern web browsers have largely deprecated support for Java Applets due to security concerns.
+        To run this, you may need to use an older browser, a Java Development Kit (JDK) with the `appletviewer` tool,
+        or configure your browser to allow Applets (which is generally not recommended for security).
+    </p>
+</body>
+</html>
